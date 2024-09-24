@@ -5,7 +5,10 @@
 * Group Chatting
 
 ## Home Page
+
 ### LOGIN
-![HOME PAGE](https://ibb.co/BZhd2J6)
+![](https://i.postimg.cc/d0bnQxXz/image.png)
+
 ### SIGN UP
-![Sign Up](https://ibb.co/02Z1NNW)
+![](https://i.postimg.cc/15BW0Mnq/image.png)
+
