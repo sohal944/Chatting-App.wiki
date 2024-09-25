@@ -12,3 +12,10 @@
 ### SIGN UP
 ![](https://i.postimg.cc/15BW0Mnq/image.png)
 
+##Chatting Area 
+![](https://i.postimg.cc/RVVgJq3C/image.png)
+
+##Live message
+![](https://i.postimg.cc/zDpjN5xs/image.png)
+
+
